@@ -258,6 +258,17 @@
       "checked": "2026-12-29"
     },
     {
+      "slug": "little-rock-tattoo-festival-2027",
+      "name": "Little Rock Tattoo Festival",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "venue": "Statehouse Convention Center",
+      "city": "Little Rock",
+      "state": "AR",
+      "url": "https://tattoofest.com/",
+      "checked": "2026-12-29"
+    },
+    {
       "slug": "tacoma-tattoo-expo-2027",
       "name": "Tacoma Tattoo Expo",
       "start": "2027-03-12",
@@ -756,6 +767,17 @@
       "city": "Tampa",
       "state": "FL",
       "url": "https://inkmaniafest.com/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "lansing-tattoo-festival-2027",
+      "name": "Lansing Tattoo Festival",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "venue": "Lansing Center",
+      "city": "Lansing",
+      "state": "MI",
+      "url": "https://tattoofest.com/",
       "checked": "2026-12-29"
     },
     {
