@@ -265,7 +265,13 @@
       "venue": "Statehouse Convention Center",
       "city": "Little Rock",
       "state": "AR",
-      "url": "https://tattoofest.com/",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
+      "url": "https://littlerocktattoo.com/",
       "checked": "2026-12-29"
     },
     {
@@ -349,6 +355,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://milwaukeetattoofestival.com/",
       "checked": "2026-12-29"
     },
@@ -404,6 +411,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://memphistattoofestival.com/",
       "checked": "2026-12-29"
     },
@@ -499,7 +507,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
-      "tickets": "Free for children 14 and under with a guardian.",
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://tattootoledo.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -594,6 +602,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://davenporttattoo.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -642,7 +651,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
-      "tickets": "Free for children 14 and under with a guardian.",
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://greenbaytattoofestival.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -676,6 +685,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://louisvilletattoofestival.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -738,6 +748,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://stlouistattoofestival.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -777,7 +788,13 @@
       "venue": "Lansing Center",
       "city": "Lansing",
       "state": "MI",
-      "url": "https://tattoofest.com/",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
+      "url": "https://lansingtattoo.com/",
       "checked": "2026-12-29"
     },
     {
@@ -825,7 +842,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
-      "tickets": "Free for children 14 and under with a guardian.",
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://fortwaynetattoo.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -869,7 +886,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
-      "tickets": "Free for children 14 and under with a guardian.",
+      "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "note": "Also called the Great North Tattoo Fest.",
       "url": "https://duluthtattoofestival.com/event-info/",
       "checked": "2026-12-29"
@@ -1035,7 +1052,7 @@
         "11 am to 10 pm",
         "11 am to 7 pm"
       ],
-      "tickets": "$30 a day. Free for children 12 and under.",
+      "tickets": "$25 a day or $60 for the weekend, bought online. Free for children 12 and under.",
       "url": "https://grandrapidstattoo.com/event-info/",
       "checked": "2026-12-29"
     },
@@ -1044,7 +1061,7 @@
       "name": "Tampa Tattoo Arts Festival",
       "start": "2027-10-22",
       "end": "2027-10-24",
-      "venue": "Tampa Convention Center",
+      "venue": "Florida State Fairgrounds",
       "city": "Tampa",
       "state": "FL",
       "hours": [
