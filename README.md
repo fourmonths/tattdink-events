@@ -1,2 +1,21 @@
-# tattdink-events
-The list of US tattoo events shown at tattd.ink/events
+# Tattoo events on tattd.ink
+
+`events.json` is the list shown at https://tattd.ink/events. The site rereads it about once an hour, so a change pushed to `main` goes live without publishing the site. This project is public: event facts only, nothing private.
+
+## What counts
+
+- US tattoo conventions, expos and festivals open to the public, with a set venue and dates. No shop parties, guest spots, trade-only events or online events.
+- Dates and venue must come from the organizer's own site or social page, or the venue's site. A listing site is only a lead. If sources disagree, use the organizer. If the organizer hasn't posted it, leave it out.
+- Leave out `hours`, `tickets` or `note` when the organizer hasn't posted them. Never guess.
+
+## Fields
+
+`slug` (name and year, never changed later), `name`, `start` and `end` (YYYY-MM-DD, in the event's own time), `venue`, `city`, `state` (two letters), `hours` (one entry for each day, like "2 pm to 11 pm"), `tickets`, `note`, `url` (the organizer's page, https), `checked` (the day the details were last confirmed).
+
+Write in plain words of your own, no em dashes, no hype and no text copied from an event's site.
+
+## Changing it
+
+1. Edit `events.json`.
+2. Run `node check.mjs`. It removes ended events and stops on mistakes. Fix the entry, never the check.
+3. Commit and push to `main`.

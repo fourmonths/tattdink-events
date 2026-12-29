@@ -1,0 +1,761 @@
+{
+  "events": [
+    {
+      "slug": "amarillo-tattoo-expo-2027",
+      "name": "Amarillo Tattoo Expo",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "venue": "Spark by Hilton",
+      "city": "Amarillo",
+      "state": "TX",
+      "url": "https://www.inkmasterstattooshow.com/events/amarillo-tattoo-expo-january-8-11-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "philadelphia-tattoo-arts-festival-2027",
+      "name": "Philadelphia Tattoo Arts Festival",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "venue": "Pennsylvania Convention Center",
+      "city": "Philadelphia",
+      "state": "PA",
+      "url": "https://villainarts.com/shows/philadelphia-pa/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "minneapolis-tattoo-arts-festival-2027",
+      "name": "Minneapolis Tattoo Arts Festival",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "venue": "Hyatt Regency Minneapolis",
+      "city": "Minneapolis",
+      "state": "MN",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/minneapolis-mn/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "san-diego-tattoo-arts-festival-2027",
+      "name": "San Diego Tattoo Arts Festival",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "venue": "Del Mar Fairgrounds",
+      "city": "Del Mar",
+      "state": "CA",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/san-diego-ca/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "maine-tattoo-arts-festival-2027",
+      "name": "Maine Tattoo Arts Festival",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "venue": "Thompson's Point",
+      "city": "Portland",
+      "state": "ME",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/maine/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "star-of-texas-tattoo-art-revival-2027",
+      "name": "Star of Texas Tattoo Art Revival",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "venue": "Palmer Events Center",
+      "city": "Austin",
+      "state": "TX",
+      "note": "Free for children 12 and under with an adult.",
+      "url": "https://golivefast.com/contentsaus.php",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "jacksonville-tattoo-arts-festival-2027",
+      "name": "Jacksonville Tattoo Arts Festival",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "venue": "Prime F. Osborn III Convention Center",
+      "city": "Jacksonville",
+      "state": "FL",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/jacksonville-fl/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "rosemont-tattoo-expo-2027",
+      "name": "Rosemont Tattoo Expo",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "venue": "Crowne Plaza Chicago O'Hare",
+      "city": "Rosemont",
+      "state": "IL",
+      "url": "https://www.inkmasterstattooshow.com/events/rosemont-ink-masters-tattoo-expo-february-13-15-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "grovetown-tattoo-expo-2027",
+      "name": "Grovetown Tattoo Expo",
+      "start": "2027-02-12",
+      "end": "2027-02-14",
+      "venue": "Columbia County Exhibition Center",
+      "city": "Grovetown",
+      "state": "GA",
+      "url": "https://www.inkmasterstattooshow.com/events/grovetown-tattoo-expo-february-6-8-2026-1-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "cleveland-tattoo-arts-festival-2027",
+      "name": "Cleveland Tattoo Arts Festival",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "venue": "Huntington Convention Center",
+      "city": "Cleveland",
+      "state": "OH",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/shows/cleveland-oh/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "austin-tattoo-expo-2027",
+      "name": "Austin Tattoo Expo",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "venue": "Austin Marriott South",
+      "city": "Austin",
+      "state": "TX",
+      "url": "https://www.inkmasterstattooshow.com/events/austin-tattoo-expo-february-20-22-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "atlanta-tattoo-arts-festival-2027",
+      "name": "Atlanta Tattoo Arts Festival",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "venue": "AmericasMart Building 3",
+      "city": "Atlanta",
+      "state": "GA",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/shows/atlanta-ga/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "odessa-tattoo-expo-2027",
+      "name": "Odessa Tattoo Expo",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "venue": "Ector County Coliseum, Barn G",
+      "city": "Odessa",
+      "state": "TX",
+      "url": "https://www.inkmasterstattooshow.com/events/odessa-tattoo-expo-march-6-8-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "killeen-tattoo-expo-2027",
+      "name": "Killeen Tattoo Expo",
+      "start": "2027-03-11",
+      "end": "2027-03-14",
+      "venue": "Killeen Civic and Conference Center",
+      "city": "Killeen",
+      "state": "TX",
+      "url": "https://www.inkmasterstattooshow.com/events/killeen-tattoo-expo-march-12-15-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "charlotte-tattoo-arts-festival-2027",
+      "name": "Charlotte Tattoo Arts Festival",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "venue": "Park Expo, Liberty Hall",
+      "city": "Charlotte",
+      "state": "NC",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/shows/charlotte-nc/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "tacoma-tattoo-expo-2027",
+      "name": "Tacoma Tattoo Expo",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "venue": "Tacoma Dome",
+      "city": "Tacoma",
+      "state": "WA",
+      "hours": [
+        "12 pm to 9 pm",
+        "12 pm to 9 pm",
+        "10 am to 7 pm"
+      ],
+      "url": "https://www.tacomadome.org/events/detail/tacoma-tattoo-expo-2027",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "chicago-tattoo-arts-festival-2027",
+      "name": "Chicago Tattoo Arts Festival",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "venue": "Donald E. Stephens Convention Center",
+      "city": "Rosemont",
+      "state": "IL",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/chicago-il/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "lake-granbury-tattoo-expo-2027",
+      "name": "Lake Granbury Tattoo Expo",
+      "start": "2027-03-26",
+      "end": "2027-03-28",
+      "venue": "Lake Granbury Conference Center",
+      "city": "Granbury",
+      "state": "TX",
+      "url": "https://www.inkmasterstattooshow.com/events/lake-granbury-tx-tattoo-expo-march-27-29-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "milwaukee-tattoo-festival-2027",
+      "name": "Milwaukee Tattoo Festival",
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "venue": "Baird Center",
+      "city": "Milwaukee",
+      "state": "WI",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "url": "https://milwaukeetattoofestival.com/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "baltimore-tattoo-arts-festival-2027",
+      "name": "Baltimore Tattoo Arts Festival",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "venue": "Baltimore Convention Center",
+      "city": "Baltimore",
+      "state": "MD",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/baltimore-md/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "pigeon-forge-tattoo-expo-2027",
+      "name": "Pigeon Forge Tattoo Expo",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "venue": "The Ramsey Hotel and Convention Center",
+      "city": "Pigeon Forge",
+      "state": "TN",
+      "url": "https://www.inkmasterstattooshow.com/events/pigeon-forge-tennessee-tattoo-expo-october-23-25-2026-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "raleigh-tattoo-arts-festival-2027",
+      "name": "Raleigh Tattoo Arts Festival",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "venue": "North Carolina State Fairgrounds",
+      "city": "Raleigh",
+      "state": "NC",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/raleigh-nc/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "salt-lake-city-tattoo-expo-2027",
+      "name": "Salt Lake City Tattoo Expo",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "venue": "Salt Palace Convention Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "hours": [
+        "3 pm to 11 pm",
+        "12 pm to 11 pm",
+        "12 pm to 8 pm"
+      ],
+      "tickets": "$25 a day or $50 for the weekend. Buy online ahead of time, or pay cash at the door.",
+      "note": "The expo's 25th anniversary. The organizers list more than 500 tattoo artists.",
+      "url": "https://www.slctattooexpo.com/",
+      "checked": "2026-12-26"
+    },
+    {
+      "slug": "ny-empire-state-tattoo-expo-2027",
+      "name": "NY Empire State Tattoo Expo",
+      "start": "2027-04-30",
+      "end": "2027-05-02",
+      "venue": "Westchester County Center",
+      "city": "White Plains",
+      "state": "NY",
+      "hours": [
+        "4 pm to 12 am",
+        "12 pm to 12 am",
+        "12 pm to 7 pm"
+      ],
+      "url": "https://www.empirestatetattooexpo.com/info/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "cincinnati-tattoo-arts-festival-2027",
+      "name": "Cincinnati Tattoo Arts Festival",
+      "start": "2027-05-07",
+      "end": "2027-05-09",
+      "venue": "First Financial Center",
+      "city": "Cincinnati",
+      "state": "OH",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/cincinnati-oh/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "st-louis-tattoo-arts-festival-2027",
+      "name": "St. Louis Tattoo Arts Festival",
+      "start": "2027-05-14",
+      "end": "2027-05-16",
+      "venue": "America's Center",
+      "city": "St. Louis",
+      "state": "MO",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "url": "https://villainarts.com/tattoo-art-festivals/st-louis-mo/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "kansas-city-tattoo-arts-festival-2027",
+      "name": "Kansas City Tattoo Arts Festival",
+      "start": "2027-05-28",
+      "end": "2027-05-30",
+      "venue": "Sheraton Kansas City at Crown Center",
+      "city": "Kansas City",
+      "state": "MO",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/kansas-city-mo/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "omaha-tattoo-arts-festival-2027",
+      "name": "Omaha Tattoo Arts Festival",
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "venue": "CHI Health Center",
+      "city": "Omaha",
+      "state": "NE",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "url": "https://villainarts.com/tattoo-art-festivals/omaha-ne/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "davenport-tattoo-festival-2027",
+      "name": "Davenport Tattoo Festival",
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "venue": "Davenport RiverCenter",
+      "city": "Davenport",
+      "state": "IA",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "url": "https://davenporttattoo.com/event-info/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "houston-tattoo-arts-festival-2027",
+      "name": "Houston Tattoo Arts Festival",
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "venue": "NRG Center",
+      "city": "Houston",
+      "state": "TX",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/houston-tx/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "denver-tattoo-arts-festival-2027",
+      "name": "Denver Tattoo Arts Festival",
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "venue": "National Western Center",
+      "city": "Denver",
+      "state": "CO",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/denver-co/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "louisville-tattoo-festival-2027",
+      "name": "Louisville Tattoo Festival",
+      "start": "2027-06-25",
+      "end": "2027-06-27",
+      "venue": "Kentucky Expo Center",
+      "city": "Louisville",
+      "state": "KY",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "url": "https://louisvilletattoofestival.com/event-info/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "oklahoma-city-tattoo-arts-festival-2027",
+      "name": "Oklahoma City Tattoo Arts Festival",
+      "start": "2027-06-25",
+      "end": "2027-06-27",
+      "venue": "Oklahoma City Convention Center",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/oklahoma-city-ok/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "greensboro-tattoo-arts-festival-2027",
+      "name": "Greensboro Tattoo Arts Festival",
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "venue": "Greensboro Complex",
+      "city": "Greensboro",
+      "state": "NC",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$25 a day or $50 for the weekend. Free for children under 12.",
+      "url": "https://villainarts.com/tattoo-art-festivals/greensboro-nc/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "inkcarceration-music-and-tattoo-festival-2027",
+      "name": "Inkcarceration Music and Tattoo Festival",
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "venue": "Ohio State Reformatory",
+      "city": "Mansfield",
+      "state": "OH",
+      "tickets": "Three-day passes, sold on the festival's site.",
+      "note": "A rock and metal festival with tattoo artists on site.",
+      "url": "https://inkcarceration.com/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "st-louis-tattoo-festival-2027",
+      "name": "St. Louis Tattoo Festival",
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "venue": "St. Charles Convention Center",
+      "city": "St. Charles",
+      "state": "MO",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "url": "https://stlouistattoofestival.com/event-info/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "ink-mania-fest-2027",
+      "name": "Ink Mania Fest",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "venue": "Florida State Fairgrounds, Entertainment Hall",
+      "city": "Tampa",
+      "state": "FL",
+      "url": "https://inkmaniafest.com/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "long-beach-tattoo-arts-festival-2027",
+      "name": "Long Beach Tattoo Arts Festival",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "venue": "Long Beach Convention and Entertainment Center",
+      "city": "Long Beach",
+      "state": "CA",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/long-beach-ca/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "nashville-tattoo-arts-festival-2027",
+      "name": "Nashville Tattoo Arts Festival",
+      "start": "2027-08-06",
+      "end": "2027-08-08",
+      "venue": "The Fairgrounds Nashville",
+      "city": "Nashville",
+      "state": "TN",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/nashville-tn/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "wildwood-tattoo-arts-festival-2027",
+      "name": "Wildwood Tattoo Arts Festival",
+      "start": "2027-08-13",
+      "end": "2027-08-15",
+      "venue": "Wildwoods Convention Center",
+      "city": "Wildwood",
+      "state": "NJ",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/wildwood-nj/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "hell-city-tattoo-festival-phoenix-2027",
+      "name": "Hell City Tattoo Festival Phoenix",
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "venue": "Arizona Biltmore",
+      "city": "Phoenix",
+      "state": "AZ",
+      "url": "https://hellcity.com/pages/attending-artists-phoenix-1",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "colorado-springs-tattoo-arts-festival-2027",
+      "name": "Colorado Springs Tattoo Arts Festival",
+      "start": "2027-08-27",
+      "end": "2027-08-29",
+      "venue": "Norris Penrose Event Center",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/colorado-springs-co/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "boston-tattoo-convention-2027",
+      "name": "Boston Tattoo Convention",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "venue": "Shriners Auditorium",
+      "city": "Wilmington",
+      "state": "MA",
+      "note": "The convention's 25th year.",
+      "url": "https://bostontattooconvention.com/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "syracuse-tattoo-arts-festival-2027",
+      "name": "Syracuse Tattoo Arts Festival",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "venue": "The Oncenter",
+      "city": "Syracuse",
+      "state": "NY",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/syracuse-ny/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "meadowlands-tattoo-arts-festival-2027",
+      "name": "Meadowlands Tattoo Arts Festival",
+      "start": "2027-09-24",
+      "end": "2027-09-26",
+      "venue": "Meadowlands Expo Center",
+      "city": "Secaucus",
+      "state": "NJ",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/meadowlands/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "savannah-tattoo-arts-festival-2027",
+      "name": "Savannah Tattoo Arts Festival",
+      "start": "2027-10-01",
+      "end": "2027-10-03",
+      "venue": "Savannah Convention Center",
+      "city": "Savannah",
+      "state": "GA",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/savannah-ga/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "milwaukee-tattoo-arts-festival-2027",
+      "name": "Milwaukee Tattoo Arts Festival",
+      "start": "2027-10-08",
+      "end": "2027-10-10",
+      "venue": "Baird Center",
+      "city": "Milwaukee",
+      "state": "WI",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "url": "https://villainarts.com/tattoo-art-festivals/milwaukee-wi/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "pittsburgh-tattoo-arts-festival-2027",
+      "name": "Pittsburgh Tattoo Arts Festival",
+      "start": "2027-10-15",
+      "end": "2027-10-17",
+      "venue": "David L. Lawrence Convention Center",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/pittsburgh-pa/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "grand-rapids-tattoo-festival-2027",
+      "name": "Grand Rapids Tattoo Festival",
+      "start": "2027-10-22",
+      "end": "2027-10-24",
+      "venue": "DeVos Place",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "tickets": "$30 a day. Free for children 12 and under.",
+      "url": "https://grandrapidstattoo.com/event-info/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "tampa-tattoo-arts-festival-2027",
+      "name": "Tampa Tattoo Arts Festival",
+      "start": "2027-10-22",
+      "end": "2027-10-24",
+      "venue": "Tampa Convention Center",
+      "city": "Tampa",
+      "state": "FL",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/tampa-fl/",
+      "checked": "2026-12-29"
+    },
+    {
+      "slug": "asheville-tattoo-arts-festival-2027",
+      "name": "Asheville Tattoo Arts Festival",
+      "start": "2027-11-05",
+      "end": "2027-11-07",
+      "venue": "Harrah's Cherokee Center",
+      "city": "Asheville",
+      "state": "NC",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://villainarts.com/tattoo-art-festivals/asheville-nc/",
+      "checked": "2026-12-29"
+    }
+  ]
+}
