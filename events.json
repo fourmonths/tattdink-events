@@ -931,6 +931,22 @@
       "checked": "2026-12-29"
     },
     {
+      "slug": "cedar-rapids-tattoo-festival-2027",
+      "name": "Cedar Rapids Tattoo Festival",
+      "start": "2027-09-10",
+      "end": "2027-09-12",
+      "venue": "Cedar Rapids Convention Complex",
+      "city": "Cedar Rapids",
+      "state": "IA",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 7 pm"
+      ],
+      "url": "https://tattoofest.com/",
+      "checked": "2026-12-29"
+    },
+    {
       "slug": "new-orleans-tattoo-arts-festival-2027",
       "name": "New Orleans Tattoo Arts Festival",
       "start": "2027-09-10",

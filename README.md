@@ -14,6 +14,7 @@ These came straight from the organizer and beat older details still on their sit
 
 - Tampa Tattoo Arts Festival, October 22 to 24, 2027: Florida State Fairgrounds, not the Tampa Convention Center (confirmed December 29, 2026).
 - Tattoo Fest shows, 2027: Friday 1 pm to 10 pm, Saturday 11 am to 10 pm, Sunday 11 am to 7 pm (confirmed December 29, 2026).
+- Cedar Rapids Tattoo Festival, September 10 to 12, 2027: Cedar Rapids Convention Complex, 350 1st Ave NE (confirmed December 29, 2026).
 
 ## Fields
 
