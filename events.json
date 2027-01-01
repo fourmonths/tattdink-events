@@ -8,8 +8,15 @@
       "venue": "Spark by Hilton",
       "city": "Amarillo",
       "state": "TX",
+      "hours": [
+        "1 pm to 11 pm",
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Thursday and Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/amarillo-tattoo-expo-january-8-11-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "pensacola-tattoo-expo-2027",
@@ -19,9 +26,14 @@
       "venue": "Pensacola Interstate Fair, Building 1",
       "city": "Pensacola",
       "state": "FL",
-      "tickets": "Sold at the door only.",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/pensacola-fl-tattoo-expo-may-1-3-2026-1-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "philadelphia-tattoo-arts-festival-2027",
@@ -31,8 +43,14 @@
       "venue": "Pennsylvania Convention Center",
       "city": "Philadelphia",
       "state": "PA",
+      "hours": [
+        "2 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/shows/philadelphia-pa/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "chattanooga-tattoo-expo-2027",
@@ -42,8 +60,14 @@
       "venue": "Embassy Suites by Hilton Chattanooga Hamilton Place",
       "city": "Chattanooga",
       "state": "TN",
+      "hours": [
+        "11 am to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 10 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/clarksville-tennessee-tattoo-expo-july-9-12-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "minneapolis-tattoo-arts-festival-2027",
@@ -58,8 +82,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/minneapolis-mn/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "san-diego-tattoo-arts-festival-2027",
@@ -74,8 +99,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/san-diego-ca/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "maine-tattoo-arts-festival-2027",
@@ -90,8 +116,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/maine/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "nashville-tattoo-expo-2027",
@@ -101,8 +128,14 @@
       "venue": "Quattro Evento Receptions",
       "city": "Nashville",
       "state": "TN",
+      "hours": [
+        "11 am to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 10 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/chatanooga-tennessee-tattoo-expo-january-15-17-2027-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "star-of-texas-tattoo-art-revival-2027",
@@ -129,8 +162,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/jacksonville-fl/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "pittsburgh-tattoo-expo-2027",
@@ -151,8 +185,14 @@
       "venue": "Crowne Plaza Chicago O'Hare",
       "city": "Rosemont",
       "state": "IL",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/rosemont-ink-masters-tattoo-expo-february-13-15-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "grovetown-tattoo-expo-2027",
@@ -162,8 +202,14 @@
       "venue": "Columbia County Exhibition Center",
       "city": "Grovetown",
       "state": "GA",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/grovetown-tattoo-expo-february-6-8-2026-1-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "cleveland-tattoo-arts-festival-2027",
@@ -178,8 +224,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/shows/cleveland-oh/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "kansas-city-tattoo-expo-2027",
@@ -189,8 +236,14 @@
       "venue": "Kansas City Marriott Downtown",
       "city": "Kansas City",
       "state": "MO",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/kansas-city-tattoo-expo-january-16-18-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "austin-tattoo-expo-2027",
@@ -200,8 +253,14 @@
       "venue": "Austin Marriott South",
       "city": "Austin",
       "state": "TX",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/austin-tattoo-expo-february-20-22-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "atlanta-tattoo-arts-festival-2027",
@@ -216,8 +275,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/shows/atlanta-ga/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "odessa-tattoo-expo-2027",
@@ -227,8 +287,14 @@
       "venue": "Ector County Coliseum, Barn G",
       "city": "Odessa",
       "state": "TX",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/odessa-tattoo-expo-march-6-8-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "killeen-tattoo-expo-2027",
@@ -238,8 +304,15 @@
       "venue": "Killeen Civic and Conference Center",
       "city": "Killeen",
       "state": "TX",
+      "hours": [
+        "Not posted yet",
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/killeen-tattoo-expo-march-12-15-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "charlotte-tattoo-arts-festival-2027",
@@ -254,8 +327,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/shows/charlotte-nc/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "little-rock-tattoo-festival-2027",
@@ -298,8 +372,14 @@
       "venue": "Hilton Garden Inn San Antonio-Live Oak",
       "city": "Live Oak",
       "state": "TX",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/alamo-city-san-antonio-tattoo-expo-march-20-22-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "chicago-tattoo-arts-festival-2027",
@@ -314,9 +394,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
-      "tickets": "$25 a day or $50 for the weekend. Free for children under 12.",
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/chicago-il/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "niagara-falls-tattoo-expo-2027",
@@ -326,9 +406,14 @@
       "venue": "Niagara Falls Convention Center",
       "city": "Niagara Falls",
       "state": "NY",
-      "tickets": "$25 a day or $40 for all three days.",
+      "hours": [
+        "11 am to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 10 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/niagara-falls-tattoo-expo-march-26-28-2027",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "auburn-tattoo-expo-2027",
@@ -338,9 +423,14 @@
       "venue": "Fingerlakes Mall Event Center",
       "city": "Auburn",
       "state": "NY",
-      "tickets": "$25 a day or $40 for all three days. $5 off on Friday before 5 pm.",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/auburn-ny-tattoo-expo-april-2-4-2027",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "milwaukee-tattoo-festival-2027",
@@ -372,8 +462,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/baltimore-md/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "pigeon-forge-tattoo-expo-2027",
@@ -383,8 +474,14 @@
       "venue": "The Ramsey Hotel and Convention Center",
       "city": "Pigeon Forge",
       "state": "TN",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/pigeon-forge-tennessee-tattoo-expo-october-23-25-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "fort-lauderdale-tattoo-expo-2027",
@@ -394,9 +491,14 @@
       "venue": "Fort Lauderdale Marriott North",
       "city": "Fort Lauderdale",
       "state": "FL",
-      "tickets": "$25 a day or $40 for all three days.",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/ft-lauderdale-fl-tattoo-expo-april-16-18-2027",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "memphis-tattoo-festival-2027",
@@ -428,8 +530,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/raleigh-nc/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "salt-lake-city-tattoo-expo-2027",
@@ -490,9 +593,14 @@
       "venue": "Four Points by Sheraton Tallahassee Downtown",
       "city": "Tallahassee",
       "state": "FL",
-      "tickets": "$25 a day or $40 for all three days.",
+      "hours": [
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/tallahassee-fl-tattoo-expo-april-30-may-2-2027",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "toledo-tattoo-festival-2027",
@@ -524,8 +632,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/cincinnati-oh/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "lake-granbury-tattoo-expo-2027",
@@ -535,9 +644,14 @@
       "venue": "Lake Granbury Conference Center",
       "city": "Granbury",
       "state": "TX",
-      "tickets": "$25 a day or $40 for all three days.",
+      "hours": [
+        "1 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/lake-granbury-tx-tattoo-expo-may-7-9-2027",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "st-louis-tattoo-arts-festival-2027",
@@ -552,9 +666,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
-      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/st-louis-mo/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "kansas-city-tattoo-arts-festival-2027",
@@ -569,8 +683,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/kansas-city-mo/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "omaha-tattoo-arts-festival-2027",
@@ -585,9 +700,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
-      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "tickets": "$20 a day or $40 for the weekend, sold at the door only. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/omaha-ne/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "davenport-tattoo-festival-2027",
@@ -619,8 +734,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/houston-tx/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "denver-tattoo-arts-festival-2027",
@@ -635,8 +751,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$23 a day or $45 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/denver-co/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "green-bay-tattoo-festival-2027",
@@ -702,8 +819,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/oklahoma-city-ok/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "greensboro-tattoo-arts-festival-2027",
@@ -718,9 +836,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
-      "tickets": "$25 a day or $50 for the weekend. Free for children under 12.",
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/greensboro-nc/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "inkcarceration-music-and-tattoo-festival-2027",
@@ -810,8 +928,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/long-beach-ca/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "nashville-tattoo-arts-festival-2027",
@@ -826,8 +945,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/nashville-tn/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "fort-wayne-tattoo-festival-2027",
@@ -859,8 +979,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/wildwood-nj/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "fairbanks-tattoo-expo-2027",
@@ -870,8 +991,16 @@
       "venue": "8 Star Events Center",
       "city": "Fairbanks",
       "state": "AK",
+      "hours": [
+        "1 pm to 11 pm",
+        "1 pm to 11 pm",
+        "1 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a multi-day pass. $5 off before 5 pm on Wednesday, Thursday and Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/fairbanks-ak-tattoo-expo-august-12-17-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "duluth-tattoo-festival-2027",
@@ -915,8 +1044,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/colorado-springs-co/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "juneau-tattoo-expo-2027",
@@ -926,9 +1056,14 @@
       "venue": "Elizabeth Peratrovich Hall",
       "city": "Juneau",
       "state": "AK",
-      "tickets": "Sold at the door only.",
+      "hours": [
+        "11 am to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 9 pm"
+      ],
+      "tickets": "$25 a day or $40 for a weekend pass, sold at the door only. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/juneau-ak-tattoo-expo-august-21-23-2026-1",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "cedar-rapids-tattoo-festival-2027",
@@ -959,8 +1094,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/new-orleans-la/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "boston-tattoo-convention-2027",
@@ -987,8 +1123,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/syracuse-ny/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "meadowlands-tattoo-arts-festival-2027",
@@ -1003,8 +1140,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/meadowlands/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "savannah-tattoo-arts-festival-2027",
@@ -1019,8 +1157,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/savannah-ga/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "milwaukee-tattoo-arts-festival-2027",
@@ -1035,9 +1174,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
-      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/milwaukee-wi/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "pittsburgh-tattoo-arts-festival-2027",
@@ -1052,8 +1191,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/pittsburgh-pa/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "grand-rapids-tattoo-festival-2027",
@@ -1085,8 +1225,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/tampa-fl/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "hell-city-tattoo-festival-columbus-2027",
@@ -1112,8 +1253,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/asheville-nc/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "slug": "san-antonio-tattoo-arts-festival-2027",
@@ -1128,9 +1270,9 @@
         "11 am to 11 pm",
         "11 am to 8 pm"
       ],
-      "tickets": "$20 a day or $40 for the weekend. Free for children under 12.",
+      "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/san-antonio-tx/",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     }
   ]
 }
