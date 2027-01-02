@@ -15,6 +15,7 @@
         "11 am to 9 pm"
       ],
       "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Thursday and Friday.",
+      "note": "The organizer's site also lists this show for December 2026, and it no longer shows tickets for January. Check with them before you travel.",
       "url": "https://www.inkmasterstattooshow.com/events/amarillo-tattoo-expo-january-8-11-2026-1",
       "checked": "2026-12-31"
     },
@@ -104,6 +105,23 @@
       "checked": "2026-12-31"
     },
     {
+      "slug": "inkers-tattoo-expo-roswell-2027",
+      "name": "Inkers Tattoo Expo Roswell",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "venue": "The Gala Event Center",
+      "city": "Roswell",
+      "state": "NM",
+      "hours": [
+        "3 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$20 a day or $40 for a weekend pass, sold at the door only.",
+      "url": "https://inkerstattooexpo.com/",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "maine-tattoo-arts-festival-2027",
       "name": "Maine Tattoo Arts Festival",
       "start": "2027-01-29",
@@ -145,9 +163,10 @@
       "venue": "Palmer Events Center",
       "city": "Austin",
       "state": "TX",
+      "tickets": "Weekend and single-day passes, with a discount for buying online ahead of time. Free for children 12 and under with an adult.",
       "note": "Free for children 12 and under with an adult.",
       "url": "https://golivefast.com/contentsaus.php",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
     },
     {
       "slug": "jacksonville-tattoo-arts-festival-2027",
@@ -174,8 +193,9 @@
       "venue": "DoubleTree by Hilton Pittsburgh-Green Tree",
       "city": "Pittsburgh",
       "state": "PA",
+      "tickets": "Sold online and at the door.",
       "url": "https://pittsburghtattooexpo.com/",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
     },
     {
       "slug": "rosemont-tattoo-expo-2027",
@@ -263,6 +283,47 @@
       "checked": "2026-12-31"
     },
     {
+      "slug": "dc-tattoo-expo-2027",
+      "name": "DC Tattoo Expo",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "venue": "DoubleTree by Hilton Crystal City",
+      "city": "Arlington",
+      "state": "VA",
+      "tickets": "Sold online and at the door.",
+      "url": "https://dctattooexpo.com/show-info.php",
+      "checked": "2027-01-01"
+    },
+    {
+      "slug": "highrollers-tattoo-expo-2027",
+      "name": "HighRollers Tattoo Expo",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "venue": "Inn of the Mountain Gods",
+      "city": "Mescalero",
+      "state": "NM",
+      "url": "https://highrollerstattoo.com/",
+      "checked": "2027-01-01"
+    },
+    {
+      "slug": "santa-rosa-tattoos-and-blues-2027",
+      "name": "Santa Rosa Tattoos and Blues",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "venue": "Flamingo Resort and Spa",
+      "city": "Santa Rosa",
+      "state": "CA",
+      "hours": [
+        "12 pm to 8 pm",
+        "12 pm to 8 pm",
+        "12 pm to 6 pm"
+      ],
+      "tickets": "Sold ahead on Eventbrite and at the door.",
+      "note": "The event's 35th year.",
+      "url": "https://www.santarosatattoosandblues.com/",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "atlanta-tattoo-arts-festival-2027",
       "name": "Atlanta Tattoo Arts Festival",
       "start": "2027-03-05",
@@ -278,6 +339,23 @@
       "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/shows/atlanta-ga/",
       "checked": "2026-12-31"
+    },
+    {
+      "slug": "motor-city-tattoo-expo-2027",
+      "name": "Motor City Tattoo Expo",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "venue": "Detroit Renaissance Center",
+      "city": "Detroit",
+      "state": "MI",
+      "hours": [
+        "12 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 7 pm"
+      ],
+      "tickets": "Sold online and at the door. Free for children under 12.",
+      "url": "https://www.themotorcitytattooexpo.com/",
+      "checked": "2027-01-01"
     },
     {
       "slug": "odessa-tattoo-expo-2027",
@@ -361,8 +439,9 @@
         "12 pm to 9 pm",
         "10 am to 7 pm"
       ],
+      "tickets": "Sold through Ticketmaster. Each ticket is good for one day, and weekend passes are available.",
       "url": "https://www.tacomadome.org/events/detail/tacoma-tattoo-expo-2027",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
     },
     {
       "slug": "alamo-city-tattoo-expo-2027",
@@ -396,7 +475,41 @@
       ],
       "tickets": "$25 a day or $50 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/chicago-il/",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
+    },
+    {
+      "slug": "inkers-tattoo-expo-carlsbad-2027",
+      "name": "Inkers Tattoo Expo Carlsbad",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "venue": "Walter Gerrells Performing Arts and Exhibition Center",
+      "city": "Carlsbad",
+      "state": "NM",
+      "hours": [
+        "3 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "tickets": "$20 a day or $40 for a weekend pass, sold at the door only.",
+      "url": "https://inkerstattooexpo.com/",
+      "checked": "2027-01-01"
+    },
+    {
+      "slug": "nashville-full-moon-tattoo-and-horror-festival-2027",
+      "name": "Nashville Full Moon Tattoo and Horror Festival",
+      "start": "2027-03-26",
+      "end": "2027-03-28",
+      "venue": "Sonesta Nashville Airport",
+      "city": "Nashville",
+      "state": "TN",
+      "hours": [
+        "4 pm to 10 pm",
+        "11 am to 10 pm",
+        "11 am to 5 pm"
+      ],
+      "tickets": "Sold online and at the door.",
+      "url": "https://fullmooninc.net/nashville-full-moon-tattoo-and-horror-festival",
+      "checked": "2027-01-01"
     },
     {
       "slug": "niagara-falls-tattoo-expo-2027",
@@ -447,7 +560,24 @@
       ],
       "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://milwaukeetattoofestival.com/",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
+    },
+    {
+      "slug": "space-city-tattoo-expo-2027",
+      "name": "Space City Tattoo Expo",
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "venue": "The Westin Huntsville",
+      "city": "Huntsville",
+      "state": "AL",
+      "hours": [
+        "12 pm to 12 am",
+        "12 pm to 12 am",
+        "From 12 pm"
+      ],
+      "tickets": "Free for military, law enforcement, EMS and firefighters.",
+      "url": "https://www.spacecitytattooexpo.com/",
+      "checked": "2027-01-01"
     },
     {
       "slug": "baltimore-tattoo-arts-festival-2027",
@@ -467,6 +597,22 @@
       "checked": "2026-12-31"
     },
     {
+      "slug": "new-england-tattoo-expo-2027",
+      "name": "New England Tattoo Expo",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "venue": "Mohegan Sun",
+      "city": "Uncasville",
+      "state": "CT",
+      "hours": [
+        "4 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://newenglandtattooexpo.com/registration/",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "pigeon-forge-tattoo-expo-2027",
       "name": "Pigeon Forge Tattoo Expo",
       "start": "2027-04-09",
@@ -484,6 +630,34 @@
       "checked": "2026-12-31"
     },
     {
+      "slug": "roc-city-tattoo-expo-2027",
+      "name": "Roc City Tattoo Expo",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "venue": "Joseph A. Floreano Rochester Riverside Convention Center",
+      "city": "Rochester",
+      "state": "NY",
+      "hours": [
+        "11 am to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 7 pm"
+      ],
+      "tickets": "$15 a day or $40 for a weekend pass.",
+      "url": "https://www.roccitytattooexpo.com/",
+      "checked": "2027-01-01"
+    },
+    {
+      "slug": "divine-intervention-tattoo-convention-2027",
+      "name": "Divine Intervention Tattoo Convention",
+      "start": "2027-04-16",
+      "end": "2027-04-18",
+      "venue": "Union Station",
+      "city": "Kansas City",
+      "state": "MO",
+      "url": "https://divineinterventiontattooconvention.com/index.html",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "fort-lauderdale-tattoo-expo-2027",
       "name": "Fort Lauderdale Tattoo Expo",
       "start": "2027-04-16",
@@ -499,6 +673,18 @@
       "tickets": "$25 a day or $40 for a weekend pass. $5 off before 5 pm on Friday.",
       "url": "https://www.inkmasterstattooshow.com/events/ft-lauderdale-fl-tattoo-expo-april-16-18-2027",
       "checked": "2026-12-31"
+    },
+    {
+      "slug": "carnival-of-ink-springfield-2027",
+      "name": "Carnival of Ink Springfield",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "venue": "Ozark Empire Fairgrounds E-Plex",
+      "city": "Springfield",
+      "state": "MO",
+      "tickets": "Sold online through StubWire.",
+      "url": "https://suhuew-ed.myshopify.com/pages/convention-schedule",
+      "checked": "2027-01-01"
     },
     {
       "slug": "memphis-tattoo-festival-2027",
@@ -550,7 +736,7 @@
       "tickets": "$25 a day or $50 for the weekend. Buy online ahead of time, or pay cash at the door.",
       "note": "The expo's 25th anniversary. The organizers list more than 500 tattoo artists.",
       "url": "https://www.slctattooexpo.com/",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
     },
     {
       "slug": "sarasota-tattoo-expo-2027",
@@ -570,6 +756,18 @@
       "checked": "2026-12-29"
     },
     {
+      "slug": "tattoonooga-2027",
+      "name": "TattooNooga",
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "venue": "Camp Jordan Arena",
+      "city": "Chattanooga",
+      "state": "TN",
+      "tickets": "$15 to $70 plus fees, sold online.",
+      "url": "https://www.eventeny.com/events/tattoonooga-30339/",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "ny-empire-state-tattoo-expo-2027",
       "name": "NY Empire State Tattoo Expo",
       "start": "2027-04-30",
@@ -582,8 +780,9 @@
         "12 pm to 12 am",
         "12 pm to 7 pm"
       ],
+      "tickets": "Sold online or at the door.",
       "url": "https://www.empirestatetattooexpo.com/info/",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
     },
     {
       "slug": "tallahassee-tattoo-expo-2027",
@@ -617,7 +816,7 @@
       ],
       "tickets": "$25 a day or $55 for the weekend, bought online. Free for children 14 and under with a guardian.",
       "url": "https://tattootoledo.com/event-info/",
-      "checked": "2026-12-29"
+      "checked": "2027-01-01"
     },
     {
       "slug": "cincinnati-tattoo-arts-festival-2027",
@@ -703,6 +902,17 @@
       "tickets": "$20 a day or $40 for the weekend, sold at the door only. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/omaha-ne/",
       "checked": "2026-12-31"
+    },
+    {
+      "slug": "sin-city-tattoo-fest-2027",
+      "name": "Sin City Tattoo Fest",
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "venue": "Tuscany Suites and Casino",
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://www.sincitytattoofest.com/",
+      "checked": "2027-01-01"
     },
     {
       "slug": "davenport-tattoo-festival-2027",
@@ -824,6 +1034,24 @@
       "checked": "2026-12-31"
     },
     {
+      "slug": "pacific-ink-and-art-expo-2027",
+      "name": "Pacific Ink and Art Expo",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "venue": "Neal S. Blaisdell Center, Exhibition Hall",
+      "city": "Honolulu",
+      "state": "HI",
+      "hours": [
+        "3 pm to 11 pm",
+        "11 am to 11 pm",
+        "12 pm to 6 pm"
+      ],
+      "tickets": "Sold through Ticketmaster.",
+      "note": "Also known as the Hawaii Tattoo Expo.",
+      "url": "https://www.hawaiitattooexpo.com/",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "greensboro-tattoo-arts-festival-2027",
       "name": "Greensboro Tattoo Arts Festival",
       "start": "2027-07-16",
@@ -888,6 +1116,17 @@
       "checked": "2026-12-29"
     },
     {
+      "slug": "carnival-of-ink-las-vegas-2027",
+      "name": "Carnival of Ink Las Vegas",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "venue": "Plaza Hotel and Casino, Sierra Ballroom",
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://suhuew-ed.myshopify.com/pages/convention-schedule",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "ink-mania-fest-2027",
       "name": "Ink Mania Fest",
       "start": "2027-07-30",
@@ -948,6 +1187,18 @@
       "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/nashville-tn/",
       "checked": "2026-12-31"
+    },
+    {
+      "slug": "anchorage-tattoo-expo-2027",
+      "name": "Anchorage Tattoo Expo",
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "venue": "Sheraton Anchorage Hotel and Spa",
+      "city": "Anchorage",
+      "state": "AK",
+      "tickets": "Sold at the door only. $5 off before 5 pm on Thursday and Friday.",
+      "url": "https://www.inkmasterstattooshow.com/events/anchorage-ak-tattoo-expo-august-6-9-2026-1",
+      "checked": "2027-01-01"
     },
     {
       "slug": "fort-wayne-tattoo-festival-2027",
@@ -1111,6 +1362,18 @@
       "checked": "2026-12-29"
     },
     {
+      "slug": "lake-of-the-ozarks-invitational-2027",
+      "name": "Lake of the Ozarks Invitational",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "venue": "The Lodge of Four Seasons",
+      "city": "Lake Ozark",
+      "state": "MO",
+      "note": "A tattoo convention run by Carnival of Ink.",
+      "url": "https://suhuew-ed.myshopify.com/pages/convention-schedule",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "syracuse-tattoo-arts-festival-2027",
       "name": "Syracuse Tattoo Arts Festival",
       "start": "2027-09-17",
@@ -1162,6 +1425,17 @@
       "checked": "2026-12-31"
     },
     {
+      "slug": "capital-district-tattoo-expo-2027",
+      "name": "Capital District Tattoo Expo",
+      "start": "2027-10-08",
+      "end": "2027-10-10",
+      "venue": "Albany Capital Center",
+      "city": "Albany",
+      "state": "NY",
+      "url": "https://www.capitaldistricttattoo.com/",
+      "checked": "2027-01-01"
+    },
+    {
       "slug": "milwaukee-tattoo-arts-festival-2027",
       "name": "Milwaukee Tattoo Arts Festival",
       "start": "2027-10-08",
@@ -1177,6 +1451,22 @@
       "tickets": "$20 a day or $40 for the weekend, online or at the door. Free for children under 12.",
       "url": "https://villainarts.com/tattoo-art-festivals/milwaukee-wi/",
       "checked": "2026-12-31"
+    },
+    {
+      "slug": "tommys-tattoo-convention-2027",
+      "name": "Tommy's Tattoo Convention",
+      "start": "2027-10-08",
+      "end": "2027-10-10",
+      "venue": "Mohegan Sun Expo Center",
+      "city": "Uncasville",
+      "state": "CT",
+      "hours": [
+        "4 pm to 11 pm",
+        "11 am to 11 pm",
+        "11 am to 8 pm"
+      ],
+      "url": "https://tommystattooconvention.com/",
+      "checked": "2027-01-01"
     },
     {
       "slug": "pittsburgh-tattoo-arts-festival-2027",
